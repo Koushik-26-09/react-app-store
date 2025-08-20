@@ -1,0 +1,116 @@
+.bg-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fff1eb, #ace0f9);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  font-family: 'Bree Serif', serif;
+  color: #1e293b;
+}
+
+.header {
+  font-size: 34px;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 20px;
+}
+
+.search-container {
+  display: flex;
+  align-items: center;
+  background: #ffffff;
+  border: 1px solid #dfe2e5;
+  padding: 6px 12px;
+  border-radius: 25px;
+  margin-bottom: 20px;
+  width: 280px;
+}
+
+.search-input {
+  border: none;
+  outline: none;
+  flex: 1;
+  font-size: 15px;
+  padding: 6px;
+  font-family: 'Bree Serif', serif;
+  color: #1e293b;
+}
+
+.search-container img {
+  width: 20px;
+  height: 20px;
+}
+
+.tabs-list {
+  display: flex;
+  gap: 10px;
+  list-style: none;
+  padding: 0;
+  margin: 15px 0;
+}
+
+.apps-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 20px;
+  width: 100%;
+  max-width: 700px;
+}
+/* Footer */
+.app-footer {
+  margin: 40px 0 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.credit {
+  margin: 0;
+  color: #1e293b;
+  font-family: "Bree Serif", serif;
+  font-size: 16px;
+}
+
+.author {
+  color: #2563eb;
+}
+
+.social-links {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  justify-content: center;
+}
+
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+  background: #ffffff;
+  border: 1px solid #dfe2e5;
+  padding: 8px 12px;
+  border-radius: 999px;
+  font-family: "Bree Serif", serif;
+  color: #1e293b;
+  transition: transform 0.15s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.social-link:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.12);
+  border-color: #2563eb;
+}
+
+.icon {
+  width: 18px;
+  height: 18px;
+  fill: #2563eb;
+  display: block;
+}

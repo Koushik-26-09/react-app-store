@@ -1,0 +1,23 @@
+.tab-button {
+  border: 1px solid #dfe2e5;
+  background: #ffffff;
+  color: #7b8794;
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  font-family: 'Bree Serif', serif;
+  transition: all 0.3s ease;
+}
+
+.tab-button:hover {
+  background: #ace0f9;
+  color: #1e293b;
+  border-color: #2563eb;
+}
+
+.active-tab {
+  background: #2563eb;
+  color: #ffffff;
+  border: 1px solid #2563eb;
+}

@@ -1,0 +1,32 @@
+/* App Card */
+.app-item {
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 15px;
+  text-align: center;
+  border: 1px solid #dfe2e5;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+  font-family: 'Bree Serif', serif;
+}
+
+.app-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.15);
+  border-color: #2563eb;
+}
+
+.app-icon {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 8px;
+  border-radius: 12px;
+  background: #fff1eb;
+}
+
+.app-item p {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1e293b;
+}
