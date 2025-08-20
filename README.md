@@ -1,6 +1,20 @@
-In this project, let's build an **App Store** by applying the concepts we have learned till now.
+# 📱 App Store
+A simple React-based App Store project where users can search and filter apps by category.  
 
-### Refer to the image below:
+## 🚀 Live Demo
+🔗 [View App](https://kornerapps.ccbp.tech/)
+
+## 📂 GitHub Repository
+🔗 [GitHub Repo](https://github.com/Koushik-26-09/react-app-store)
+## ✨ Features
+- Browse apps by category using tabs  
+- Search apps instantly with a search bar  
+- Responsive design with clean UI  
+## 🛠️ Tech Stack
+- ReactJS  
+- JavaScript (ES6)  
+- HTML5 & CSS3  
+###  Image below:
 
 <br/>
 <div style="text-align: center;">
@@ -8,15 +22,6 @@ In this project, let's build an **App Store** by applying the concepts we have l
 </div>
 <br/>
 
-### Design Files
-
-<details>
-<summary>Click to view</summary>
-
-- [Extra Small (Size < 576px) and Small (Size >= 576px)](https://assets.ccbp.in/frontend/content/react-js/app-store-sm-output-v2.png)
-- [Medium (Size >= 768px), Large (Size >= 992px) and Extra Large (Size >= 1200px)](https://assets.ccbp.in/frontend/content/react-js/app-store-lg-output-v2.png)
-
-</details>
 
 ### Set Up Instructions
 
@@ -27,39 +32,7 @@ In this project, let's build an **App Store** by applying the concepts we have l
 - Start up the app using `npm start`
 </details>
 
-### Completion Instructions
 
-<details>
-<summary>Functionality to be added</summary>
-<br/>
-
-The app must have the following functionalities
-
-- Initially, the **Social** tab should be active and the apps with **Social** as their category should be displayed
-- When a value is provided in the search input
-  - The apps in the active category, that include search input value in their name should be displayed
-  - When another tab is clicked, the apps in the corresponding category, that include search input value in their name should be displayed
-  - The search should be case insensitive
-- When the search input is empty,
-  - All the apps in the active category should be displayed
-  - When another tab is clicked, the apps in the corresponding category should be displayed
-- The `AppStore` component is provided with `tabsList`. It consists of a list of tabItem objects with the following properties in each tabItem object
-
-  |     Key     | Data Type |
-  | :---------: | :-------: |
-  |    tabId    |  String   |
-  | displayText |  String   |
-
-- The `AppStore` component is provided with `appsList`. It consists of a list of app objects with the following properties in each app object
-
-  |   Key    | Data Type |
-  | :------: | :-------: |
-  |  appId   |  Number   |
-  | appName  |  String   |
-  | imageUrl |  String   |
-  | category |  String   |
-
-</details>
 
 <details>
 <summary>Components Structure</summary>
@@ -69,46 +42,6 @@ The app must have the following functionalities
     <img src="https://assets.ccbp.in/frontend/content/react-js/app-store-component-structure-breakdown.png" alt="app store component structure breakdown" style="max-width:100%;box-shadow:0 2.8px 2.2px rgba(0, 0, 0, 0.12)">
 </div>
 <br/>
-
-</details>
-
-<details>
-<summary>Implementation Files</summary>
-<br/>
-
-Use these files to complete the implementation:
-
-- `src/components/AppStore/index.js`
-- `src/components/AppStore/index.css`
-- `src/components/TabItem/index.js`
-- `src/components/TabItem/index.css`
-- `src/components/AppItem/index.js`
-- `src/components/AppItem/index.css`
-
-</details>
-
-### Quick Tips
-
-<details>
-<summary>Click to view</summary>
-<br>
-
-- You can use the `cursor` CSS property to specify the mouse cursor to be displayed when pointing over an element
-
-  ```
-    cursor: pointer;
-  ```
-
-  <br/>
-   <img src="https://assets.ccbp.in/frontend/content/react-js/cursor-pointer-img.png" alt="cursor pointer" style="width:100px" />
-
-- You can use the below `outline` CSS property for buttons and input elements to remove the highlighting when the elements are clicked
-
-  ```
-    outline: none;
-  ```
-
-</details>
 
 ### Resources
 
@@ -141,9 +74,7 @@ Use these files to complete the implementation:
 
 </details>
 
-> ### _Things to Keep in Mind_
->
-> - All components you implement should go in the `src/components` directory.
-> - Don't change the component folder names as those are the files being imported into the tests.
-> - **Do not remove the pre-filled code**
-> - Want to quickly review some of the concepts you’ve been learning? Take a look at the Cheat Sheets.
+## 👨‍💻 Author
+**Koushik**   
+- 🔗 GitHub: [Koushik-26-09](https://github.com/Koushik-26-09)  
+- 💼 LinkedIn: [Koushik26](https://www.linkedin.com/in/koushik26)  
